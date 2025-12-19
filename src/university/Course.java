@@ -4,13 +4,11 @@ public class Course {
     private String courseName;
     private int credits;
 
-    // Constructor
     public Course(String courseName, int credits) {
         this.courseName = courseName;
         this.credits = credits;
     }
 
-    // Getters and Setters
     public String getCourseName() {
         return courseName;
     }
@@ -27,7 +25,6 @@ public class Course {
         this.credits = credits;
     }
 
-    // Method
     public void displayCourse() {
         System.out.println("Course: " + courseName + ", Credits: " + credits);
     }
